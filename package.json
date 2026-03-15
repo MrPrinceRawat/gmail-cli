@@ -1,5 +1,5 @@
 {
-  "name": "@princerawat/gmail-cli",
+  "name": "@mrprincerawat/gmail-cli",
   "version": "0.1.0",
   "description": "A modern Gmail CLI — read, send, and manage email from the terminal",
   "type": "module",
