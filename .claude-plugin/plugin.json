@@ -1,0 +1,14 @@
+{
+  "name": "gmail-cli",
+  "version": "0.1.0",
+  "description": "Read, send, and manage Gmail from Claude Code. Interactive inbox, compose, reply, search, archive — all from the terminal.",
+  "author": {
+    "name": "Prince Rawat",
+    "url": "https://github.com/MrPrinceRawat"
+  },
+  "homepage": "https://github.com/MrPrinceRawat/gmail-cli",
+  "repository": "https://github.com/MrPrinceRawat/gmail-cli",
+  "license": "MIT",
+  "keywords": ["gmail", "email", "cli", "terminal", "inbox"],
+  "skills": "./skills/"
+}

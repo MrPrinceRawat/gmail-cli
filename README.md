@@ -109,6 +109,23 @@ When composing or replying, you get a multiline editor right in the terminal:
 
 Emails are sent as clean HTML with proper formatting — they look great in any inbox.
 
+## Claude Code Plugin
+
+This repo is also a Claude Code plugin. Install it and use `/gmail` to manage email from Claude Code.
+
+```bash
+claude plugin add MrPrinceRawat/gmail-cli
+```
+
+Then in Claude Code:
+
+```
+/gmail inbox
+/gmail compose user@example.com -s "hey" -b "call tomorrow?"
+```
+
+Or just ask Claude naturally: "check my inbox", "send an email to john", "search for invoices".
+
 ## How it works
 
 - **Commands** print to stdout — pipe-friendly, greppable, supports `--json`
